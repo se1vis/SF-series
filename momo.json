@@ -178,10 +178,7 @@
     {
       "type": "direct",
       "tag": "DIRECT",
-      "domain_resolver": {
-        "server": "alidns-doh",
-        "strategy": "prefer_ipv6"
-      }
+      "domain_resolver": "alidns-doh"
     },
     {
       "type": "selector",
@@ -853,10 +850,7 @@
     "final": "🚦 最终",
     "auto_detect_interface": true,
     "default_http_client": "proxy",
-    "default_domain_resolver": {
-      "server": "alidns-doh",
-      "strategy": "ipv4_only"
-    }
+    "default_domain_resolver": "alidns-doh"
   },
   "services": [
     {

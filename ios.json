@@ -105,7 +105,8 @@
       },
       {
         "query_type": "AAAA",
-        "action": "reject"
+        "action": "predefined",
+        "rcode": "NOERROR"
       },
       {
         "query_type": [
