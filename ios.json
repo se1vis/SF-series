@@ -606,6 +606,10 @@
         "outbound": "🇨🇳 国内流量"
       },
       {
+        "domain_suffix": "safebrowsing.apple",
+        "outbound": "📦 sing-box"
+      },
+      {
         "rule_set": "Apple",
         "outbound": "🍎 苹果"
       },
